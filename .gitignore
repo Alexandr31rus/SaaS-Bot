@@ -232,3 +232,4 @@ __pycache__/
 .DS_Store
 *.db
 bot.log
+.idea/
